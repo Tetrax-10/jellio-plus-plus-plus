@@ -12,8 +12,8 @@
                 "changelog": "This is just a fork of [braindaamage's repo](https://github.com/braindaamage/jellio-plus-plus-plus/tree/direct-play) to build the dll. All credits goes to them.",
                 "targetAbi": "12.0.0.0",
                 "sourceUrl": "https://github.com/Tetrax-10/jellio-plus-plus-plus/releases/download/v1.10.0.0/jellio_1.10.0.0.zip",
-                "checksum": "c2a858361d37e079a78d386c2f0e6342",
-                "timestamp": "2026-12-14T10:11:07Z"
+                "checksum": "789af72c0d8e38a88016009b283849ad",
+                "timestamp": "2026-12-14T10:11:18Z"
             },
             {
                 "version": "1.9.6.0",
