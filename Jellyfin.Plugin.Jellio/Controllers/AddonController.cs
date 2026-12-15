@@ -720,7 +720,7 @@ public class AddonController : ControllerBase
         {
             Url = $"{baseUrl}/Videos/{dto.Id}/stream{extension}{query}",
             Name = "Jellio++ - Direct Play",
-            Description = $"{source.Name}\nOriginal file, no transcoding",
+            Description = source.Name,
             BehaviorHints = new BehaviorHintsDto
             {
                 Filename = string.IsNullOrEmpty(source.Path) ? null : Path.GetFileName(source.Path),
