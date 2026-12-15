@@ -684,10 +684,10 @@ public class AddonController : ControllerBase
                     return hlsStreams;
                 }
 
-                // Direct play first (original file, untouched); HLS streams stay as fallback.
+                // Direct play (original file, untouched)
                 var directStream = BuildDirectPlayStream(dto, source, baseUrl, authToken, subtitles);
                 LogBuffer.AddLog($"[Stream]   Direct play URL: {RedactToken(directStream.Url, authToken)}", LogLevel.Info);
-                return new[] { directStream }.Concat(hlsStreams);
+                return new[] { directStream };
             });
         }).ToList();
 
